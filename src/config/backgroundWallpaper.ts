@@ -95,7 +95,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				{
 					name: "GitHub",
 					icon: "fa7-brands:github",
-					url: "https://github.com/NeverBeCarryC-Y",
+					url: "https://github.com/yyfabcd",
 					showName: true,
 				},
 				{

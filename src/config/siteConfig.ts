@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "记录与分享",
 
 	// 站点 URL
-	site_url: "https://neverbecarryc-y.github.io",
+	site_url: "https://yyfabcd.github.io",
 
 	// 站点描述
 	description: "YYF 的个人博客，记录日常随笔、学习笔记与技术分享。",
